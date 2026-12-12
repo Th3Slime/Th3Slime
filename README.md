@@ -25,10 +25,9 @@ Managed Service Provider supporting a varied portfolio of external client busine
 | Network Scanner with nmap | [Network-Scanner-with-nmap](https://github.com/Th3Slime/Network-Scanner-with-nmap) |
 | Password Auditing with John the Ripper | [Password-Auditing-with-John-the-Ripper](https://github.com/Th3Slime/Password-Auditing-with-John-the-Ripper) |
 | Firewall Configuration with UFW (Uncomplicated Firewall) | [Firewall-Configuration-with-UFW-Uncomplicated-Firewall-](https://github.com/Th3Slime/Firewall-Configuration-with-UFW-Uncomplicated-Firewall-) |
-| Home Lab Infrastructure Overview | [Homelab-Infrastructure](https://github.com/Th3Slime/Homelab-Infrastructure) |
-| Network traffic analysis (Wireshark labs) | [Wireshark-Traffic-Analysis-Labs](https://github.com/Th3Slime/Wireshark-Traffic-Analysis-Labs) |
-| Linux Threat Detection & Log Monitoring | [Linux-Threat-Detection-Lab](https://github.com/Th3Slime/Linux-Threat-Detection-Lab) |
 | Private, Local AI Assistant (RAG + Ollama) — offline, no cloud | [local-ai-rag-assistant](https://github.com/Th3Slime/local-ai-rag-assistant) |
+
+**Currently building:** SOC Log Detector — a Docker + Python pipeline that turns web-server logs into triaged security alerts (repo coming soon).
 
 ## Tools
 
@@ -43,7 +42,7 @@ Managed Service Provider supporting a varied portfolio of external client busine
 </div>
 
 ### Network
-<div> <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" /> <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" /> <img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" /> <img src="https://img.shields.io/badge/-UFW-FF6B35?&style=for-the-badge&logo=ubuntu&logoColor=white" /> <img src="https://img.shields.io/badge/-John%20the%20Ripper-8B0000?&style=for-the-badge&logo=key&logoColor=white" /> <img src="https://img.shields.io/badge/-nmap-FF0000?&style=for-the-badge&logo=nmap&logoColor=white" /> <img src="https://img.shields.io/badge/-Draw.io-000000?&style=for-the-badge&logo=diagramsdotnet&logoColor=white" /> <img src="https://img.shields.io/badge/-Oracle%20VirtualBox-183A4E?&style=for-the-badge&logo=virtualbox&logoColor=white" /> </div>
+<div> <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" /> <img src="https://img.shields.io/badge/-UFW-FF6B35?&style=for-the-badge&logo=ubuntu&logoColor=white" /> <img src="https://img.shields.io/badge/-John%20the%20Ripper-8B0000?&style=for-the-badge&logo=key&logoColor=white" /> <img src="https://img.shields.io/badge/-nmap-FF0000?&style=for-the-badge&logo=nmap&logoColor=white" /> <img src="https://img.shields.io/badge/-Draw.io-000000?&style=for-the-badge&logo=diagramsdotnet&logoColor=white" /> <img src="https://img.shields.io/badge/-Oracle%20VirtualBox-183A4E?&style=for-the-badge&logo=virtualbox&logoColor=white" /> </div>
 
 ### Self-Hosted Infrastructure
 <div>
@@ -54,8 +53,12 @@ Managed Service Provider supporting a varied portfolio of external client busine
 <img src="https://img.shields.io/badge/-Prometheus-E6522C?&style=for-the-badge&logo=prometheus&logoColor=white" />
 </div>
 
-## Certifications (in progress)
-<div> <img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" /> <img src="https://img.shields.io/badge/-Network%2B-007ACC?&style=for-the-badge&logo=CompTIA&logoColor=white" /> <img src="https://img.shields.io/badge/-A%2B-4D4D4D?&style=for-the-badge&logo=CompTIA&logoColor=white" /> <img src="https://img.shields.io/badge/-CySA%2B-00CC00?&style=for-the-badge&logo=CompTIA&logoColor=white" /> <img src="https://img.shields.io/badge/-CDSA-006400?&style=for-the-badge&logoColor=white" /> <img src="https://img.shields.io/badge/-CCD-000080?&style=for-the-badge&logoColor=white" /> </div>
+## Certifications
+
+**In progress:**
+<div> <img src="https://img.shields.io/badge/-CompTIA%20A%2B%20(in%20progress)-4D4D4D?&style=for-the-badge&logo=CompTIA&logoColor=white" /> </div>
+
+**Planned:** Network+ · Security+ · CySA+ · CDSA · CCD
 
 ## GitHub Activity
 <div>
